@@ -44,4 +44,6 @@ You're welcome to stream, record and share videos of the demo, including on mone
 
 ## Licence
 
-This repository only hosts the demo downloads. Through Her Eyes, its story, art, music and code are © Afternote Interactive, all rights reserved. Please don't re-upload or redistribute the files. Full terms: https://www.afternoteinteractive.com/terms
+© 2026 Jemima Ann Biju, trading as Afternote Interactive. All rights reserved.
+
+This repository only hosts the demo downloads. Through Her Eyes, its story, art, music and code may not be re-uploaded or redistributed. Please share a link to this page instead. Full terms: https://www.afternoteinteractive.com/terms
